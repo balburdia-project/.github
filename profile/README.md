@@ -1,3 +1,5 @@
+**English** | [Português (Brasil)](https://github.com/balburdia-project/.github/blob/main/profile/README.pt-BR.md)
+
 # Balburdia
 
 A self-hosted real-time communication platform featuring voice, video, screen sharing, and text.
