@@ -1,17 +1,17 @@
 # Balburdia
 
-Plataforma self-hosted de comunicação em tempo real com voz, vídeo, compartilhamento de tela e texto.
+A self-hosted real-time communication platform featuring voice, video, screen sharing, and text.
 
-## Ecossistema
+## Ecosystem
 
-| Componente | Descrição | Acesso |
+| Component | Description | Access |
 | :--- | :--- | :--- |
-| **Balburdia Server** | Backend de sinalização, salas e mídia | Privado |
-| **Balburdia Desktop** | Cliente nativo para Windows e Linux | [Releases](https://github.com/balburdia-project/balburdia-releases) |
-| **Balburdia Mobile** | Cliente móvel | Privado |
-| **Documentação** | Guias de implantação, arquitetura e configuração | [Docs](https://github.com/balburdia-project/balburdia-docs) |
+| **Balburdia Server** | Backend for signaling, rooms, and media | Private |
+| **Balburdia Desktop** | Native client for Windows and Linux | [Releases](https://github.com/balburdia-project/balburdia-releases) |
+| **Balburdia Mobile** | Mobile client | Private |
+| **Documentation** | Deployment, architecture, and configuration guides | [Docs](https://github.com/balburdia-project/balburdia-docs) |
 
-## Links Úteis
+## Useful Links
 
-- **Documentação oficial:** [github.com/balburdia-project/balburdia-docs](https://github.com/balburdia-project/balburdia-docs)
-- **Instaladores e versões:** [github.com/balburdia-project/balburdia-releases](https://github.com/balburdia-project/balburdia-releases)
+- **Official documentation:** [github.com/balburdia-project/balburdia-docs](https://github.com/balburdia-project/balburdia-docs)
+- **Installers and versions:** [github.com/balburdia-project/balburdia-releases](https://github.com/balburdia-project/balburdia-releases)
